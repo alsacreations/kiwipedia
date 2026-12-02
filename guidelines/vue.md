@@ -70,7 +70,7 @@ defineEmits<{
 </script>
 ```
 
-Pour limiter la fréquence d'un événement, [lodash.debounce](https://www.npmjs.com/package/lodash.debounce) plutôt qu'un debounce maison.
+Pour limiter la fréquence d'un événement, [`useDebounceFn`](https://vueuse.org/shared/useDebounceFn/) de VueUse (déjà dans la pile imposée) plutôt qu'un debounce maison.
 
 ## Composants globaux
 
