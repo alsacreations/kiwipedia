@@ -841,6 +841,7 @@ Maquettes / story-boards / wireframes / mockups / zoning
 
 - <https://cpu.land/> Comment fonctionne un processeur, la mémoire, un ordinateur pour exécuter un programme
 - <https://www.da.vidbuchanan.co.uk/blog/hello-png.html> Le format d'image PNG
+- <https://browser.engineering/> Comment fonctionnent les navigateurs
 
 ### Développement
 
