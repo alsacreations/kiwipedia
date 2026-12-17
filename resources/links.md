@@ -779,6 +779,7 @@ Maquettes / story-boards / wireframes / mockups / zoning
 
 - <https://recordscreen.io/> Enregistrer une portion de l'écran
 - <https://screenrec.com/> Enregistrement d'écran/son/webcam (gratuit)
+- <https://free-screen-recorder.web-free.site/> Enregistrement d'écran, micro et webcam dans le navigateur, avec découpe et export WebM (gratuit)
 - <https://small.chat/> Intégrer Slack en chat sur le site
 - <https://warpspire.com/posts/url-design/> URL design (~cool uri)
 - <https://ittavern.com/url-explained-the-fundamentals/> Les fondamentaux des URLs
