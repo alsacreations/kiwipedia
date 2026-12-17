@@ -594,6 +594,7 @@ Maquettes / story-boards / wireframes / mockups / zoning
 - <https://plyr.io/>
 - <https://www.videojs.com/> Lecteur configurable
 - <https://rishabhp.github.io/bideo.js/> Vidéo en fond de page full-viewport
+- <https://www.spokesx.com/tools/video-bitrate-file-size-calculator> Calculateur en ligne de débit vidéo, BPP, poids H.264/H.265/VP9/AV1, budget LCP HTML5 et options FFmpeg (sans compte, sans envoi de fichier)
 
 ### Canvas et WebGL
 
