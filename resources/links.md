@@ -707,6 +707,7 @@ Maquettes / story-boards / wireframes / mockups / zoning
 - <https://www.dotcom.press/history-of-domains> Histoire des noms de domaine
 - <https://www.whatsmydns.net/> Vérifier la propagation DNS
 - <https://dnschecker.org/> Vérifier la propagation DNS
+- <https://arabyhost.com/fr/tools/zone-file-checker/> Vérifier un fichier de zone DNS et corriger ses erreurs
 
 ### Autres protocoles et outils réseau
 
